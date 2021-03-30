@@ -1,0 +1,24 @@
+Liver_up, a Untapped clone, is a social media application that allows users to search, discover, and review beers and local bars.
+
+# 1. Hosting on Heroku (04/05/2021)
+# # 2. New account creation, login, and guest/demo login (04/06/2021, 2 days)
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (creating reviews & likes)
+# 3. Feature 1 - Drinks crud (04/08/2021, 2 days)
+* Logged in users can create a list of beers they would like to try
+* Logged in users can view a list of their created beer lists
+* Logged in users can edit their beer lists, remove beers, add beers
+* Logged in users can delete lists
+# 4. Feature 2 - Checkins/Reviews (04/12/2021, 2 days)
+* Logged in users can check in a beer
+* add a review
+* add a rating 
+* add optional photo
+# 5. Feature 3 - Review feed
+* Logged in users can see a review feed 
+* Logged in users can comment on reviews
+* Logged in users can cheers a a review
+# 6. Feature 4 - Profile (04/12/2021, 1 day)
+* Users have a public profile of their own drink reviews
+# 7. Production README (04/13/2018, 0.5 days)
