@@ -1,4 +1,4 @@
-Liver_up, a Untapped clone, is a social media application that allows users to search, discover, and review beers and local bars.
+Liver_up, a Untapped clone, is a social media application that allows users to search, discover, review tequilas and mezcals and cheers(ojos) others reviews.
 
 # 1. Hosting on Heroku (04/05/2021)
 # # 2. New account creation, login, and guest/demo login (04/06/2021, 2 days)
