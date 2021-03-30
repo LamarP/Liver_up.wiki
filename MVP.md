@@ -15,10 +15,10 @@ Liver_up, a Untapped clone, is a social media application that allows users to s
 * add a review
 * add a rating 
 * add optional photo
-# 5. Feature 3 - Review feed
+# 5. Feature 3 - Review feed (04/14/2021, 2 days)
 * Logged in users can see a review feed 
 * Logged in users can comment on reviews
 * Logged in users can cheers a a review
-# 6. Feature 4 - Profile (04/12/2021, 1 day)
+# 6. Feature 4 - Profile (04/16/2021, 1 day)
 * Users have a public profile of their own drink reviews
-# 7. Production README (04/13/2018, 0.5 days)
+# 7. Production README (04/13/2021, 0.5 days)
