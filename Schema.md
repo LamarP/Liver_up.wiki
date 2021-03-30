@@ -16,6 +16,9 @@
 | created_at          | datetime  | not null                  |
 | updated_at          | datetime  | not null                  |
 
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
 
 
 | Reviews     |           |                                |
@@ -26,6 +29,9 @@
 | author_id   | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+* author_id references users
+* index on author_id
+
 
 | Ojos        |           |                                |
 |-------------|-----------|--------------------------------|
@@ -35,3 +41,6 @@
 | review_id   | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+* user_id references users
+* review_id references reviews
