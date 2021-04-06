@@ -7,19 +7,19 @@
 * DELETE/api/session: logout
 # drinks
 * GET/api/drinks: returns a list of drinks for the drinks index
-* GET/api/drinks/: id: returns the show page for a specific drink, data includes name, distillery_id, type, average ratings, description, total ratings, avg ratings, total reviews, and number of reviews by current user
+* GET/api/drinks/: id: returns the show page for a specific drink, data includes name, bar_id, type, average ratings, description, total ratings, avg ratings, total reviews, and number of reviews by current user
 * POST/api/drinks: create a drink
 * PATCH/api/drinks/: id: edit and update a drink
 * DELETE/api/drinks/: id: delete a drink
-* GET/api/drinks/: id/reviews: returns index of all reviewss for drink show page (nested)
-# distillery
-* GET/api/distillery: returns a list of distilleries for the search bar
-* GET/api/distillery/: id: returns a show page for a specific distillery, data includes name, logo, location, average ratings, total tequilas
-* POST/api/distillery: create a distillery
-* PATCH/api/distillery/: id: edit a distillery
-* DELETE/api/distillery/: id: delete a distillery
-* GET/api/distillery/: id/checkins: returns index of all checkins for distillery show page (nested)
-* GET/api/distillery/: id/drinks: returns all drinks for distillery show page (nested)
+* GET/api/drinks/: id/reviews: returns index of all reviews for drink show page (nested)
+# bar
+* GET/api/bar: returns a list of bar for the search bar
+* GET/api/bar/: id: returns a show page for a specific bar, data includes name, logo, location, average ratings, total tequilas
+* POST/api/bar: create a bar
+* PATCH/api/bar/: id: edit a bar
+* DELETE/api/bar/: id: delete a bar
+* GET/api/bar/: id/checkins: returns index of all checkins for bar show page (nested)
+* GET/api/bar/: id/drinks: returns all drinks for bar show page (nested)
 # review
 * GET/api/reviews: returns relevant reviews (filtered by created_at), includes ojos/likes and comments
 * GET/api/reviews/: id: returns a information for a reviews show page, including number of toasts and comments
