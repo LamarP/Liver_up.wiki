@@ -1,33 +1,32 @@
-```javascript...
+```javascript
 
 {
   entities: {
-    distilleries: {
+    bars: {
       1: {
         id: 1,
-          name: "Siete Leguas",
-          location: "Atotonilco el Alto, Jalisco",
-          region: "Jalisco"
+          name: "Tempest",
+          location: "431 Natoma St, San Francisco, CA 94103,
+          type: "Dive"
       },
       2: {
         id: 2,
-        name: "Del Maguey",
-        location: "Remote villages of Oaxaca and Puebla",
-        region: "Oaxaca and Puebla"
+        name: "The Royale",
+        location: "800 Post St, San Francisco, CA 94109",
+        type: "Cocktail"
       },
       3: {
         id: 3,
-        name: "Casa de Los Gonzalez",
-        location: "Ayotlan, Jalisco",
-        region: "Jalisco"
+        name: "Louies",
+        location: "55 Stevenson St, San Francisco, CA 94105",
+        type: "Pub"
       }
     },
-    tequila/mezcals: {
+    drinks: {
       1: {
         id: 1,
         distillery_id: 1,
         name: "Siete Leguas",
-        nom: "1120",
         type: "Reposado",
         aged: "8 months, in white oak barrels"
         description: "Aroma of agave with hints of lemon and vanilla. Enjoy neat or in a cocktail"
@@ -46,14 +45,14 @@
           1: {
             id: 1,
             user_id: 1,
-            tequila_id: 2,
+            drink_id: 2,
             rating: 5,
             body: "barfed!!!"
           }
           2: {
             id: 2,
             user_id: 2,
-            tequila_id: 1,
+            drink_id: 1,
             rating: 4,
             body: "Met my first wife drinking this one"
           }
