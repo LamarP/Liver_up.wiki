@@ -2,9 +2,9 @@ Liver_up, a Untapped clone, is a social media application that allows users to s
 
 * Has sign in, sign up, log out fuctionality.
 * Has a demo login to try the sight
-* Users can create/update/destroy a list of drinks they'd like to try
-* Users can view a list of their created lists
+* Users can create/update/destroy a review of a drink
 * Users can post reviews with a rating and optional picture
+* Users can view a list of their reviews
 * Users can view a list of drinks
 
 # 1. Hosting on Heroku (04/05/2021)
@@ -14,11 +14,11 @@ Liver_up, a Untapped clone, is a social media application that allows users to s
 * Users can't use certain features without logging in (creating reviews & likes)
 # 3. Feature 1 - Drinks crud (04/08/2021, 2 days)
 * Logged in users can view a list of all drinks
-* Logged in users can view a list of their created drink lists
-* Logged in users can edit their tequila/mezcal lists, remove tequilas/mezcals, add tequilas/mezcals
+* Logged in users can view a list of their reviewed drinks
+* Logged in users can edit their reviews
 * Logged in users can delete lists
-# 4. Feature 2 - Checkins/Reviews (04/12/2021, 2 days)
-* Logged in users can check in a tequila/mezcal
+# 4. Feature 2 - Reviews (04/12/2021, 2 days)
+* Logged in users can review in a drink
 * add a review
 * add a rating 
 * add optional photo
