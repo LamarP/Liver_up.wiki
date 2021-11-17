@@ -1,1 +1,1 @@
-[placeholder](n/a)Welcome to the Liver_up wiki!
+Welcome to the Liver_up wiki!
