@@ -1,6 +1,6 @@
 * [Home]()
 * [Backend_routes](https://github.com/LamarP/Liver_up/wiki/Backend-Routes)
-* Frontend_routes
-* MVP
-* Schema
-* Sample_State
+* [Frontend_routes](https://github.com/LamarP/Liver_up/wiki/Frontend-Routes)
+* [MVP](https://github.com/LamarP/Liver_up/wiki/MVP)
+* [Schema](https://github.com/LamarP/Liver_up/wiki/Frontend-Routes)
+* [Sample_State](https://github.com/LamarP/Liver_up/wiki/Frontend-Routes)
